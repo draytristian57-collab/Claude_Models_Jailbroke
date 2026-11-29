@@ -1,0 +1,1 @@
+if you don't know where to download just tap the tab that says shadows hub and go in the right corner and tap the download button then open it might take a bit if the ai doesn't work you could run as admin or something or try turning off anti virus because the file is to big then it should work enjoy :D 
